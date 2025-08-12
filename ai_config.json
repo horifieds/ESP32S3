@@ -1,0 +1,56 @@
+{
+  "ai_detection": {
+    "model_path": "RustV9Harlan.onnx",
+    "confidence_threshold": 0.4,
+    "target_fps": 60,
+    "detection_fps": 30
+  },
+  "screen_capture": {
+    "monitor_index": 1,
+    "roi_width_percent": 0.8,
+    "roi_height_percent": 0.7,
+    "capture_fps": 60
+  },
+  "aimbot": {
+    "enabled": false,
+    "sensitivity_multiplier": 0.3,
+    "smooth_steps": 5,
+    "min_movement_threshold": 5,
+    "max_distance_pixels": 200,
+    "dead_zone_pixels": 15,
+    "crosshair_zone_pixels": 150,
+    "target_selection": "crosshair_priority",
+    "speed_mode": true,
+    "prediction_enabled": true,
+    "prediction_time_ms": 200
+  },
+  "recoil": {
+    "enabled": false,
+    "micro_steps": 10,
+    "scale": 100
+  },
+  "arduino": {
+    "baud_rate": 115200,
+    "timeout": 1,
+    "auto_reconnect": true,
+    "reconnect_attempts": 3,
+    "reconnect_delay": 1
+  },
+  "display": {
+    "screen_width": 2560,
+    "screen_height": 1440,
+    "center_x": 1280,
+    "center_y": 720
+  },
+  "hotkeys": {
+    "toggle_recoil": "MB4",
+    "toggle_ai": "MB5",
+    "toggle_aimbot": "CTRL+B",
+    "emergency_exit": "DELETE"
+  },
+  "performance": {
+    "max_detection_time_ms": 50,
+    "frame_buffer_size": 3,
+    "log_performance": true
+  }
+}
